@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 生成2026年干支日历ICS文件
-每天一个全天事件，标题为：年干支 月干支 日干支
+每天一个全天事件，标题为：日干支 月干支 年干支
 每天早上10点提醒
 """
 
@@ -55,8 +55,8 @@ def generate_calendar_2026():
             # 获取干支信息
             year_gz, month_gz, day_gz = get_ganzhi_for_date(current_date)
             
-            # 格式化标题：年干支 月干支 日干支
-            title = f"{year_gz}年 {month_gz}月 {day_gz}日"
+            # 格式化标题：日干支 月干支 年干支
+            title = f"{day_gz}日 {month_gz}月 {year_gz}年"
             
             # 创建全天事件
             event = Event()
